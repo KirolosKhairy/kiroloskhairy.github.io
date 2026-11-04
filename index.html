@@ -6,10 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kirolos Khairy — Information Security &amp; Cybersecurity Portfolio</title>
   <meta name="description"
-    content="Junior SOC Analyst L1 graduate from Ural Federal University, focused on security event analysis, web security, digital forensics, and incident response.">
+    content="Information Security graduate and MEPhI master's student in Moscow. Practical projects in security monitoring, web security and DFIR.">
   <meta name="keywords"
     content="Kirolos Khairy, cybersecurity portfolio, Junior Cybersecurity Analyst, SOC L1, Ural Federal University, web security, DFIR, Wazuh, Burp Suite">
-  <meta name="theme-color" content="#101114">
+  <meta name="theme-color" content="#050b18">
   <link rel="canonical" href="https://kiroloskhairy.com/">
   <link rel="alternate" hreflang="en" href="https://kiroloskhairy.com/">
   <link rel="alternate" hreflang="ru" href="https://kiroloskhairy.com/ru/">
@@ -20,7 +20,7 @@
   <meta property="og:locale:alternate" content="ru_RU">
   <meta property="og:title" content="Kirolos Khairy — Information Security &amp; Cybersecurity Portfolio">
   <meta property="og:description"
-    content="Junior SOC Analyst L1 graduate from Ural Federal University, focused on security event analysis, web security, digital forensics, and incident response.">
+    content="Information Security graduate and MEPhI master's student in Moscow. Practical projects in security monitoring, web security and DFIR.">
   <meta property="og:url" content="https://kiroloskhairy.com/">
   <meta property="og:image" content="https://kiroloskhairy.com/images/social-card.jpg?v=20260512-3">
   <meta property="og:image:secure_url" content="https://kiroloskhairy.com/images/social-card.jpg?v=20260512-3">
@@ -30,16 +30,21 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Kirolos Khairy — Information Security &amp; Cybersecurity Portfolio">
   <meta name="twitter:description"
-    content="Junior SOC Analyst L1 focused on security event analysis, web security, digital forensics, and incident response.">
+    content="Information Security graduate and MEPhI master's student in Moscow. Security monitoring, web security and DFIR projects.">
   <meta name="twitter:image" content="https://kiroloskhairy.com/images/social-card.jpg?v=20260512-3">
 
-  <link rel="icon" href="/images/favicon-32.png?v=20260512-5" sizes="32x32" type="image/png">
-  <link rel="shortcut icon" href="/images/favicon-32.png?v=20260512-5" type="image/png">
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=20260512-5">
-  <link rel="manifest" href="/site.webmanifest?v=20260512-5">
-  <link rel="preload" href="/images/kirolos-profile.png" as="image">
-  <link rel="stylesheet" href="/css/site.css">
-  <script defer src="/Scripts/scripts.js"></script>
+  <link rel="icon" href="/images/favicon-32.png?v=20261104-v2" sizes="32x32" type="image/png">
+  <link rel="shortcut icon" href="/images/favicon-32.png?v=20261104-v2" type="image/png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=20261104-v2">
+  <link rel="manifest" href="/site.webmanifest?v=20261104-v2">
+  <link rel="preload" href="/images/kirolos-profile.webp" as="image">
+  <script src="/Scripts/theme.js?v=20261104-v2"></script>
+  <link rel="stylesheet" href="/css/tokens.css?v=20261104-v2">
+  <link rel="stylesheet" href="/css/site.css?v=20261104-visual2">
+<script defer src="/Scripts/scripts.js?v=20261104-v2"></script>
+  <script defer src="/Scripts/project-dialogs.js?v=20261104-v2"></script>
+  <link rel="stylesheet" href="/css/interactive.css?v=20261104-breakout">
+  <script defer src="/Scripts/breakout-loader.js?v=20261104-2"></script>
 </head>
 
 <body>
@@ -48,7 +53,7 @@
   <header class="site-header">
     <nav class="nav container" aria-label="Primary navigation">
       <a class="brand" href="#home" aria-label="Kirolos Khairy home">
-        <img class="brand-mark" src="/images/icon.png?v=20260512-5" width="40" height="40" alt="" aria-hidden="true">
+        <img class="brand-mark" src="/images/icon.svg?v=20261104-v2" width="40" height="40" alt="" aria-hidden="true">
         <span class="brand-copy">
           <strong>Kirolos Khairy</strong>
           <span>Information Security</span>
@@ -60,23 +65,55 @@
       </button>
       <ul class="nav-menu" id="primary-nav">
         <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#competitions">Competitions</a></li>
-        <li><a href="#education">Education</a></li>
+        <li><a href="/#experience">Experience</a></li>
         <li><a href="/pages/projects.html">Projects</a></li>
         <li><a href="/pages/certifications.html">Certifications</a></li>
         <li><a href="/pages/contact.html">Contact</a></li>
-      </ul>
-      <div class="nav-actions" role="group" aria-label="Header actions">
+      <li><details class="nav-more"><summary>More</summary><ul><li><a href="/#skills">Skills</a></li><li><a href="/#education">Education</a></li><li><a href="/#competitions">Competitions</a></li></ul></details></li></ul>
+      <div class="nav-actions" role="group" aria-label="Header actions"><button class="theme-toggle" type="button" aria-label="Change theme" aria-pressed="false" hidden><svg class="sun" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg>
+<svg class="moon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+</svg>
+</button>
         <div class="language-switcher" aria-label="Language switcher">
           <a href="/" hreflang="en" lang="en" aria-current="true">EN</a>
           <span aria-hidden="true">|</span>
           <a href="/ru/" hreflang="ru" lang="ru">RU</a>
         </div>
         <a class="social-link" href="https://github.com/KirolosKhairy" target="_blank"
-          rel="noopener noreferrer">GitHub</a>
+          rel="noopener noreferrer"><img class="brand-icon monochrome" src="/images/icons/brand-github.svg" width="20" height="20" loading="lazy" alt="" aria-hidden="true"><span>GitHub</span></a>
         <a class="social-link" href="https://www.linkedin.com/in/kirolos-khairy/" target="_blank"
-          rel="noopener noreferrer">LinkedIn</a>
+          rel="noopener noreferrer"><img class="brand-icon" src="/images/icons/brand-linkedin.svg" width="20" height="20" loading="lazy" alt="" aria-hidden="true"><span>LinkedIn</span></a>
       </div>
     </nav>
   </header>
@@ -86,47 +123,82 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="eyebrow hero-eyebrow">Cybersecurity portfolio</p>
-          <h1>Kirolos Khairy</h1>
-          <p class="hero-title-line">Junior SOC Analyst L1</p>
-          <p class="lead hero-lead">Information Security graduate from Ural Federal University, focused on SOC
-            operations, security event and log analysis, web security, and DFIR. Building practical experience through
-            security projects, labs, and competitions.</p>
+          <h1>Kirolos <span>Khairy</span></h1>
+          <p class="hero-title-line">Information Security<br>SOC, Incident Analysis &amp; DFIR</p>
+          <p class="lead hero-lead">Information Security graduate from UrFU, focused on security monitoring, incident analysis and digital forensics.</p>
           <div class="hero-actions" role="group" aria-label="Primary actions">
             <a class="button" href="/pages/projects.html">View Projects</a>
-            <a class="button secondary" href="/pages/certifications.html">View Certifications</a>
-            <a class="button ghost" href="/pages/contact.html">Contact Me</a>
-          </div>
+<a class="button secondary" href="/pages/contact.html">Contact Me</a>
+          </div><p class="hero-academic">Moscow · Master's student at MEPhI</p><div class="hero-socials"><a href="https://github.com/KirolosKhairy" target="_blank" rel="noopener noreferrer" title="GitHub"><img class="brand-icon monochrome" src="/images/icons/brand-github.svg" width="20" height="20" loading="lazy" alt="" aria-hidden="true"><span class="sr-only">GitHub</span></a><a href="https://www.linkedin.com/in/kirolos-khairy/" target="_blank" rel="noopener noreferrer" title="LinkedIn"><img class="brand-icon" src="/images/icons/brand-linkedin.svg" width="20" height="20" loading="lazy" alt="" aria-hidden="true"><span class="sr-only">LinkedIn</span></a></div>
         </div>
         <aside class="profile-card hero-profile" aria-label="Profile summary">
           <div class="profile-frame">
-            <img src="/images/kirolos-profile.png?v=20260512-3" width="480" height="640"
+            <img src="/images/kirolos-profile.webp" width="626" height="835" fetchpriority="high"
               alt="Portrait of Kirolos Khairy">
           </div>
-          <div class="profile-meta">
-            <strong>Kirolos Khairy</strong>
-            <span>Junior SOC Analyst L1</span>
-            <span>Yekaterinburg, Russia</span>
-          </div>
-          <div class="profile-focus" role="group" aria-label="Current focus areas">
+<div class="profile-focus" role="group" aria-label="Current focus areas">
             <span>SOC</span>
             <span>Web Security</span>
             <span>DFIR</span>
           </div>
         </aside>
-        <div class="quick-facts">
+      </div>
+      <div class="hero-topics">
+        <div class="container quick-facts">
           <div class="fact hero-fact">
-            <strong>SOC &amp; Incident Analysis</strong>
-            <span>Security events and logs, initial triage, MITRE ATT&amp;CK, and Cyber Kill Chain.</span>
+            <strong class="fact-title"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/activity.svg')"></span><span>SOC &amp; Incident Analysis</span></strong>
+            <span>Security events, logs & initial triage</span>
           </div>
           <div class="fact hero-fact">
-            <strong>Web Security</strong>
-            <span>OWASP Testing Guide / CWE, Burp Suite, and vulnerability analysis.</span>
+            <strong class="fact-title"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/shield-check.svg')"></span><span>Web Security</span></strong>
+            <span>OWASP, Burp Suite & vulnerability analysis</span>
           </div>
           <div class="fact hero-fact">
-            <strong>DFIR</strong>
-            <span>Windows artifact collection, integrity verification, case management, and the TRACE project.</span>
+            <strong class="fact-title"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/file-search.svg')"></span><span>DFIR</span></strong>
+            <span>Windows artifacts & the TRACE project</span>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Projects</p>
+          <h2><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/code-xml.svg')"></span><span>Practical work. Real tools.</span></h2>
+        </div>
+        <article class="project-feature">
+          <div>
+            <p class="eyebrow">Graduation project · Digital forensics</p>
+            <h3>TRACE</h3>
+            <p class="project-subtitle">DFIR Workstation</p>
+            <p>Graduation project for incident investigation: collection, import, and analysis of Windows digital
+              artifacts, integrity verification, case management, audit logging, and HTML/PDF reporting.</p>
+            <div class="tags">
+              <span class="tag"><img class="brand-icon" src="/images/icons/brand-csharp.svg" width="20" height="20" loading="lazy" alt="" aria-hidden="true"><span>C#</span></span>
+              <span class="tag"><img class="brand-icon" src="/images/icons/brand-dotnetcore.svg" width="20" height="20" loading="lazy" alt="" aria-hidden="true"><span>.NET 8</span></span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/panels-top-left.svg')"></span><span>WinForms</span></span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/file-search.svg')"></span><span>DFIR</span></span>
+            </div>
+            <div class="button-row"><a class="button secondary" href="/pages/projects/trace.html" data-case-study="trace">Explore TRACE</a></div>
+          </div>
+          <ul class="project-process" aria-label="TRACE capabilities">
+            <li><strong>Collection</strong><span>Windows artifact collection and import</span></li>
+            <li><strong>Verification</strong><span>Integrity verification and audit logging</span></li>
+            <li><strong>Reporting</strong><span>Case management and HTML/PDF reports</span></li>
+          </ul>
+        </article>
+        <article class="project-secondary">
+          <h3>Cowrie Honeypot Monitoring</h3>
+          <p>Worked with an isolated Cowrie honeypot environment to monitor attacker traffic, review logs and
+              suspicious activity indicators, and perform initial event triage.</p>
+          <div class="tags">
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/terminal.svg')"></span><span>Cowrie</span></span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/logs.svg')"></span><span>Logs</span></span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/activity.svg')"></span><span>Triage</span></span>
+            </div>
+        </article><div class="button-row"><a class="button secondary" href="/pages/projects/cowrie.html" data-case-study="cowrie">Explore Cowrie</a><a class="button secondary" href="/pages/projects/burp-aes.html" data-case-study="burp-aes">Burp AES Extension</a></div>
+        <div class="button-row section-cta"><a class="button" href="/pages/projects.html">All projects</a></div>
       </div>
     </section>
 
@@ -134,94 +206,39 @@
       <div class="container split about-layout">
         <div class="section-header">
           <p class="eyebrow">About</p>
-          <h2>Information Security Specialist — Focus on SOC, Web Security & DFIR</h2>
+          <h2><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/users.svg')"></span><span>Practical security, grounded in investigation</span></h2>
         </div>
-        <div class="text-panel elevated-panel">
-          <p>I am an Information Security graduate from Ural Federal University with a focus on SOC operations, security
-            event and log analysis, initial incident triage, web security, and digital forensics.</p>
-          <p>My practical experience includes web application security assessment using the OWASP Testing Guide,
+        <div class="about-facts"><div><h3>Specialization</h3><p>I am an Information Security graduate from Ural Federal University with a focus on SOC operations, security
+            event and log analysis, initial incident triage, web security, and digital forensics.</p></div><div><h3>Practical work</h3><p>My practical experience includes web application security assessment using the OWASP Testing Guide,
             vulnerability classification with OWASP / CWE, Burp Suite work, and analysis of security events and
-            logs in laboratory environments.</p>
-          <p>I also developed TRACE as my graduation project: a DFIR workstation for collecting, importing, and
+            logs in laboratory environments.</p></div><div><h3>Academic projects</h3><p>I also developed TRACE as my graduation project: a DFIR workstation for collecting, importing, and
             analyzing Windows digital artifacts, with integrity verification, case management, audit logging, and report
-            generation.</p>
-          <div class="button-row">
+            generation.</p></div></div><div class="button-row">
             <a class="button" href="/pages/contact.html">Get in Touch</a>
-            <a class="button secondary"
-              href="mailto:kiroloskhairy@gmail.com?subject=CV%20Request%20-%20Kirolos%20Khairy">Request CV</a>
+            
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section alt section-enhanced" id="skills">
-      <div class="container">
+      <section class="section section-enhanced" id="languages">
+      <div class="language-content">
         <div class="section-header">
-          <p class="eyebrow">Skills</p>
-          <h2>Technical areas</h2>
-          <p>Focused on the technologies and security practices reflected in my current CV and practical work.</p>
+          <p class="eyebrow">Languages</p>
+          <h2>Language skills</h2>
         </div>
         <div class="card-grid">
           <article class="card">
-            <h3>SOC &amp; Incident Analysis</h3>
-            <p>Security event and log analysis, initial incident triage, MITRE ATT&amp;CK, and Cyber Kill Chain
-              fundamentals.</p>
-            <div class="tags">
-              <span class="tag">Triage</span>
-              <span class="tag">MITRE ATT&amp;CK</span>
-              <span class="tag">Cyber Kill Chain</span>
-            </div>
+            <div class="language-label"><span class="language-symbol" aria-hidden="true">ع</span><h3>Arabic</h3></div>
+            <p>Native language.</p>
           </article>
           <article class="card">
-            <h3>SIEM &amp; Monitoring</h3>
-            <p>Wazuh and ELK Stack for event search, parsing, normalization, and security monitoring; basic IDS/IPS
-              concepts.</p>
-            <div class="tags">
-              <span class="tag">Wazuh</span>
-              <span class="tag">ELK Stack</span>
-              <span class="tag">IDS/IPS</span>
-            </div>
+            <div class="language-label"><span class="language-symbol" aria-hidden="true">Я</span><h3>Russian</h3></div>
+            <p>B1+ — working proficiency.</p>
           </article>
           <article class="card">
-            <h3>Web Security</h3>
-            <p>OWASP Testing Guide, OWASP / CWE, Burp Suite, web vulnerability analysis, and controlled security
-              testing.</p>
-            <div class="tags">
-              <span class="tag">OWASP</span>
-              <span class="tag">Burp Suite</span>
-              <span class="tag">Web Security</span>
-            </div>
-          </article>
-          <article class="card">
-            <h3>DFIR &amp; Windows Artifacts</h3>
-            <p>Collection and analysis of Windows digital artifacts, SHA-256 integrity checks, case management, and
-              audit logging.</p>
-            <div class="tags">
-              <span class="tag">DFIR</span>
-              <span class="tag">Windows Artifacts</span>
-              <span class="tag">SHA-256</span>
-            </div>
-          </article>
-          <article class="card">
-            <h3>Programming &amp; Automation</h3>
-            <p>Python for automation and data/log processing.
-            </p>
-            <div class="tags">
-              <span class="tag">Python</span>
-            </div>
-          </article>
-          <article class="card">
-            <h3>Operating Systems &amp; Tools</h3>
-            <p>Linux environments including Kali, Ubuntu, Astra, and CentOS, with practical work using Nessus, Cowrie,
-              and Git.</p>
-            <div class="tags">
-              <span class="tag">Linux</span>
-              <span class="tag">Nessus</span>
-              <span class="tag">Cowrie</span>
-              <span class="tag">Git</span>
-            </div>
+            <div class="language-label"><span class="language-symbol" aria-hidden="true">Aa</span><h3>English</h3></div>
+            <p>B1 — working proficiency.</p>
           </article>
         </div>
+      </div>
+    </section>
       </div>
     </section>
 
@@ -229,7 +246,7 @@
       <div class="container">
         <div class="section-header">
           <p class="eyebrow">Experience</p>
-          <h2>Information Security Practice</h2>
+          <h2><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/workflow.svg')"></span><span>Practical security training</span></h2>
           <p>Practical training completed</p>
         </div>
         <div class="card-grid two">
@@ -257,40 +274,107 @@
       </div>
     </section>
 
-    <section class="section alt section-enhanced" id="projects">
+    <section class="section alt section-enhanced" id="skills">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow">Projects</p>
-          <h2>Security projects</h2>
-          <p>Projects that demonstrate practical work with incident investigation, digital artifacts, monitoring, and
-            security tooling.</p>
+          <p class="eyebrow">Skills</p>
+          <h2><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/shield-check.svg')"></span><span>Technical areas</span></h2>
+          <p>Focused on the technologies and security practices reflected in my current CV and practical work.</p>
         </div>
-        <div class="card-grid two">
+        <div class="card-grid">
           <article class="card">
-            <h3>TRACE — DFIR Workstation</h3>
-            <p>Graduation project for incident investigation: collection, import, and analysis of Windows digital
-              artifacts, integrity verification, case management, audit logging, and HTML/PDF reporting.</p>
+            <span class="skill-mark" aria-hidden="true"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/activity.svg')"></span></span>
+            <h3>SOC & Incident Analysis</h3>
+            <p>Security event and log analysis, initial incident triage, MITRE ATT&amp;CK, and Cyber Kill Chain
+              fundamentals.</p>
             <div class="tags">
-              <span class="tag">C#</span>
-              <span class="tag">.NET 8</span>
-              <span class="tag">WinForms</span>
-              <span class="tag">DFIR</span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/activity.svg')"></span><span>Triage</span></span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/shield-check.svg')"></span><span>MITRE ATT&amp;CK</span></span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/shield-check.svg')"></span><span>Cyber Kill Chain</span></span>
             </div>
           </article>
           <article class="card">
-            <h3>Cowrie Honeypot Monitoring</h3>
-            <p>Worked with an isolated Cowrie honeypot environment to monitor attacker traffic, review logs and
-              suspicious activity indicators, and perform initial event triage.</p>
+            <span class="skill-mark" aria-hidden="true"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/logs.svg')"></span></span>
+            <h3>SIEM & Security Monitoring</h3>
+            <p>Wazuh and ELK Stack for event search, parsing, normalization, and security monitoring; basic IDS/IPS
+              concepts.</p>
             <div class="tags">
-              <span class="tag">Cowrie</span>
-              <span class="tag">Logs</span>
-              <span class="tag">Triage</span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/code-xml.svg')"></span><span>Wazuh</span></span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/code-xml.svg')"></span><span>ELK Stack</span></span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/network.svg')"></span><span>IDS/IPS</span></span>
+            </div>
+          </article>
+          <article class="card">
+            <span class="skill-mark" aria-hidden="true"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/shield-check.svg')"></span></span>
+            <h3>Web Application Security</h3>
+            <p>OWASP Testing Guide, OWASP / CWE, Burp Suite, web vulnerability analysis, and controlled security
+              testing.</p>
+            <div class="tags">
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/shield-check.svg')"></span><span>OWASP</span></span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/shield-check.svg')"></span><span>Burp Suite</span></span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/shield-check.svg')"></span><span>Web Security</span></span>
+            </div>
+          <a class="repository-link" href="/pages/projects/burp-aes.html">Related project</a></article>
+          <article class="card">
+            <span class="skill-mark" aria-hidden="true"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/file-search.svg')"></span></span>
+            <h3>DFIR & Digital Forensics</h3>
+            <p>Collection and analysis of Windows digital artifacts, SHA-256 integrity checks, case management, and
+              audit logging.</p>
+            <div class="tags">
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/file-search.svg')"></span><span>DFIR</span></span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/file-search.svg')"></span><span>Windows Artifacts</span></span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/shield-check.svg')"></span><span>SHA-256</span></span>
+            </div>
+          <a class="repository-link" href="/pages/projects/trace.html">Related project</a></article>
+          <article class="card">
+            <span class="skill-mark" aria-hidden="true"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/network.svg')"></span></span>
+            <h3>Networks & Operating Systems</h3>
+            <p>Linux environments including Kali, Ubuntu, Astra, and CentOS, with practical work using Nessus, Cowrie,
+              and Git.</p>
+            <div class="tags">
+              <span class="tag"><img class="brand-icon monochrome" src="/images/icons/brand-linux.svg" width="20" height="20" loading="lazy" alt="" aria-hidden="true"><span>Linux</span></span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/code-xml.svg')"></span><span>Nessus</span></span>
+              <span class="tag"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/terminal.svg')"></span><span>Cowrie</span></span>
+              <span class="tag"><img class="brand-icon" src="/images/icons/brand-git.svg" width="20" height="20" loading="lazy" alt="" aria-hidden="true"><span>Git</span></span>
+            </div>
+          <a class="repository-link" href="/pages/projects/cowrie.html">Related project</a></article>
+          <article class="card">
+            <span class="skill-mark" aria-hidden="true"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/terminal.svg')"></span></span>
+            <h3>Scripting & Automation</h3>
+            <p>Python for automation and data/log processing.
+            </p>
+            <div class="tags">
+              <span class="tag"><img class="brand-icon" src="/images/icons/brand-python.svg" width="20" height="20" loading="lazy" alt="" aria-hidden="true"><span>Python</span></span>
             </div>
           </article>
         </div>
-        <div class="button-row section-cta">
-          <a class="button" href="/pages/projects.html">View Project Details</a>
-        </div>
+      </div>
+    </section>
+
+<section class="section" id="incident-workflow"><div class="container"><div class="section-header"><p class="eyebrow">Practical workflow</p><h2>From events to findings</h2></div><div class="incident-flow"><details class="incident-step" name="incident-workflow" open><summary><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/logs.svg')"></span><span>Events & logs</span></summary><p>Search and review security events with Wazuh and ELK Stack.</p><a href="/#skills">Related work</a></details><details class="incident-step" name="incident-workflow"><summary><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/activity.svg')"></span><span>Initial analysis</span></summary><p>Review suspicious indicators and classify findings.</p><a href="/#experience">Related work</a></details><details class="incident-step" name="incident-workflow"><summary><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/file-search.svg')"></span><span>Investigation</span></summary><p>Collect Windows artifacts and verify their integrity.</p><a href="/pages/projects/trace.html">Related work</a></details><details class="incident-step" name="incident-workflow"><summary><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/workflow.svg')"></span><span>Reporting</span></summary><p>Document findings and prepare HTML/PDF reports.</p><a href="/pages/projects/trace.html">Related work</a></details></div></div></section>
+    <section class="section alt" id="education">
+      <div class="container">
+        <div class="section-header">
+            <p class="eyebrow">Education</p>
+            <h2><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/graduation-cap.svg')"></span><span>Information Security</span></h2>
+            <p>Master's studies at MEPhI, building on a completed bachelor's degree at UrFU.</p>
+          </div>
+        <article class="education-row">
+          <figure><img src="/images/mephi-campus-2026.jpg?v=20261104-1" width="960" height="720" loading="lazy" alt="MEPhI main building with its university sign and main entrance"><figcaption>NRNU MEPhI, Moscow</figcaption></figure>
+          <div class="text-panel"><h3>National Research Nuclear University MEPhI</h3>
+<p>Master's degree in Information Security, 2026–2028. Currently studying; expected completion in 2028.</p></div>
+        </article>
+<article class="education-row">
+          <figure><img src="/images/urfu-campus.jpg?v=20260512-3" width="900" height="600" loading="lazy"
+            alt="Ural Federal University campus building"><figcaption>Ural Federal University, Institute of Radioelectronics and Information Technologies.</figcaption></figure>
+          <div class="text-panel"><h3>Ural Federal University</h3>
+<p class="education-status">Bachelor's degree · 2022–2026 · Completed</p>
+<p>Graduated from the Information Security program at Ural Federal University. My graduation thesis focused
+              on an automated workstation for information security incident investigations.</p>
+<p><strong>Thesis:</strong> “Automated workstation for conducting information security incident
+              investigations” — development of the TRACE prototype for collecting and analyzing Windows digital
+              artifacts in DFIR tasks.</p></div>
+        </article>
       </div>
     </section>
 
@@ -298,7 +382,7 @@
       <div class="container">
         <div class="section-header">
           <p class="eyebrow">Competitions</p>
-          <h2>Cybersecurity competitions &amp; events</h2>
+          <h2><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/trophy.svg')"></span><span>Cybersecurity competitions &amp; events</span></h2>
           <p>Participation in cybersecurity competitions, hackathons, and professional information security events.</p>
         </div>
         <div class="card-grid two">
@@ -332,58 +416,11 @@
       </div>
     </section>
 
-    <section class="section alt section-enhanced" id="education">
-      <div class="container split">
-        <div class="media-panel">
-          <img src="/images/urfu-campus.jpg?v=20260512-3" width="900" height="600" loading="lazy"
-            alt="Ural Federal University campus building">
-          <p class="caption">Ural Federal University, Institute of Radioelectronics and Information Technologies.</p>
-        </div>
-        <div>
-          <div class="section-header">
-            <p class="eyebrow">Education</p>
-            <h2>Ural Federal University</h2>
-            <p>Bachelor's degree in Information Security (10.03.01), 2022–2026.</p>
-          </div>
-          <div class="text-panel">
-            <p>Graduated from the Information Security program at Ural Federal University. My graduation thesis focused
-              on an automated workstation for information security incident investigations.</p>
-            <p><strong>Thesis:</strong> “Automated workstation for conducting information security incident
-              investigations” — development of the TRACE prototype for collecting and analyzing Windows digital
-              artifacts in DFIR tasks.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-enhanced" id="languages">
-      <div class="container">
-        <div class="section-header">
-          <p class="eyebrow">Languages</p>
-          <h2>Language skills</h2>
-        </div>
-        <div class="card-grid">
-          <article class="card">
-            <h3>Arabic</h3>
-            <p>Native language.</p>
-          </article>
-          <article class="card">
-            <h3>Russian</h3>
-            <p>B2 — working proficiency.</p>
-          </article>
-          <article class="card">
-            <h3>English</h3>
-            <p>B1 — working proficiency.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <section class="section alt section-enhanced" id="activities">
       <div class="container">
         <div class="section-header">
           <p class="eyebrow">Activities</p>
-          <h2>Professional &amp; community activities</h2>
+          <h2><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/users.svg')"></span><span>Professional &amp; community activities</span></h2>
         </div>
         <div class="card-grid two">
           <article class="card">
@@ -400,26 +437,53 @@
       </div>
     </section>
 
+<section class="section" id="certifications"><div class="container"><div class="section-header"><p class="eyebrow">Learning & achievements</p><h2><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/graduation-cap.svg')"></span><span>Selected certificates</span></h2></div><div class="card-grid"><a class="card card-link certificate-card" href="/pages/certificate.html?id=open-doors-winner-2026"><img src="/images/Certifications/thumbs/open-doors-winner-2026.jpg" width="480" height="340" loading="lazy" alt="Open Doors 2026 Winner"><div class="card-body"><p class="meta">Open Doors / Association of Global Universities · 2026</p><h3>Open Doors 2026 Winner</h3></div></a><a class="card card-link certificate-card" href="/pages/certificate.html?id=ibm-cybersecurity-fundamentals-2025"><img src="/images/Certifications/thumbs/ibm-cybersecurity-fundamentals-2025.jpg" width="480" height="340" loading="lazy" alt="IBM SkillsBuild — Cybersecurity Fundamentals"><div class="card-body"><p class="meta">IBM SkillsBuild · 2025</p><h3>IBM SkillsBuild — Cybersecurity Fundamentals</h3></div></a><a class="card card-link certificate-card" href="/pages/certificate.html?id=eltex-network-2024"><img src="/images/Certifications/thumbs/eltex-network-2024.jpg" width="480" height="340" loading="lazy" alt="ELTEX Academy"><div class="card-body"><p class="meta">ELTEX Academy · 24 Dec 2024</p><h3>ELTEX Academy</h3></div></a></div><div class="button-row"><a class="button secondary" href="/pages/certifications.html">All certificates</a></div></div></section>
+
+    <section class="section" id="playground">
+      <div class="container">
+        <details class="breakout" id="firewall-breakout">
+          <summary><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/shield.svg')"></span><span>Firewall Breakout</span></summary>
+          <div data-game-ui hidden>
+            <div class="breakout-toolbar">
+              <div class="breakout-score"><span>Score</span><strong data-game-score>0</strong></div>
+              <div class="breakout-lives" data-game-lives role="img" aria-label="Lives: 3"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/heart.svg')"></span><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/heart.svg')"></span><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/heart.svg')"></span></div>
+              <div class="breakout-controls">
+                <button type="button" data-game-sound title="Enable sound" aria-label="Enable sound" aria-pressed="false"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/volume-x.svg')"></span></button>
+                <button type="button" data-game-pause title="Pause" aria-label="Pause" disabled><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/pause.svg')"></span></button>
+                <button type="button" data-game-reset title="Restart game" aria-label="Restart game" ><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/rotate-ccw.svg')"></span></button>
+              </div>
+            </div>
+            <div class="breakout-stage">
+              <canvas tabindex="0" role="img" aria-label="Firewall Breakout game board" aria-describedby="breakout-keyboard">Canvas support is required for this game.</canvas>
+              <div class="breakout-overlay"><h3 data-game-heading>Ready?</h3><button type="button" class="button" data-game-start>Play</button></div>
+            </div>
+            <p class="sr-only" id="breakout-keyboard">Move the paddle with a pointer, touch, or left and right arrow keys. Space starts or pauses the game; Escape pauses.</p>
+          </div>
+          <p class="breakout-status" role="status" aria-live="polite" data-game-status>Firewall Breakout</p>
+          <noscript><p class="notice">JavaScript is required for the game.</p></noscript>
+        </details>
+      </div>
+    </section>
     <section class="section alt section-enhanced" id="contact">
       <div class="container">
         <div class="section-header">
           <p class="eyebrow">Contact</p>
-          <h2>Reach me directly</h2>
-          <p>For portfolio questions, project discussion, or professional opportunities, email is the most reliable
+          <h2><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/mail.svg')"></span><span>Reach me directly</span></h2>
+          <p>For portfolio questions or technical discussion, email is the most reliable
             contact method.</p>
         </div>
         <div class="contact-list">
           <a class="contact-link" href="mailto:kiroloskhairy@gmail.com">
-            <strong>Email</strong>
+            <strong class="contact-name"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/mail.svg')"></span><span>Email</span></strong>
             <span>kiroloskhairy@gmail.com</span>
           </a>
           <a class="contact-link" href="https://github.com/KirolosKhairy" target="_blank" rel="noopener noreferrer">
-            <strong>GitHub</strong>
+            <strong class="contact-name"><img class="brand-icon monochrome" src="/images/icons/brand-github.svg" width="20" height="20" loading="lazy" alt="" aria-hidden="true"><span>GitHub</span></strong>
             <span>github.com/KirolosKhairy</span>
           </a>
           <a class="contact-link" href="https://www.linkedin.com/in/kirolos-khairy/" target="_blank"
             rel="noopener noreferrer">
-            <strong>LinkedIn</strong>
+            <strong class="contact-name"><img class="brand-icon" src="/images/icons/brand-linkedin.svg" width="20" height="20" loading="lazy" alt="" aria-hidden="true"><span>LinkedIn</span></strong>
             <span>linkedin.com/in/kirolos-khairy</span>
           </a>
         </div>
@@ -431,12 +495,15 @@
     </section>
   </main>
 
-  <button id="scroll-to-top" type="button" aria-label="Back to top">Top</button>
+  <button id="scroll-to-top" type="button" aria-label="Back to top" title="Back to top"><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/arrow-up.svg')"></span></button>
 
   <footer class="site-footer">
     <div class="container footer-grid">
       <p>&copy; 2026 Kirolos Khairy. All rights reserved.</p>
       <div class="footer-links" role="group" aria-label="Footer links">
+        <a href="/pages/image-credits.html">Image credits</a>
+        <a href="/#education">Education</a>
+        <a href="/#competitions">Competitions</a>
         <a href="/pages/projects.html">Projects</a>
         <a href="/pages/certifications.html">Certifications</a>
         <a href="/pages/contact.html">Contact</a>

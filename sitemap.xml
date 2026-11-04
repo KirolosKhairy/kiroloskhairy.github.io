@@ -2,34 +2,40 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kiroloskhairy.com/</loc>
-    <lastmod>2026-05-13</lastmod>
+    <lastmod>2026-11-04</lastmod>
   </url>
   <url>
     <loc>https://kiroloskhairy.com/ru/</loc>
-    <lastmod>2026-05-13</lastmod>
+    <lastmod>2026-11-04</lastmod>
   </url>
   <url>
     <loc>https://kiroloskhairy.com/pages/projects.html</loc>
-    <lastmod>2026-05-13</lastmod>
+    <lastmod>2026-11-04</lastmod>
   </url>
   <url>
     <loc>https://kiroloskhairy.com/ru/pages/projects.html</loc>
-    <lastmod>2026-05-13</lastmod>
+    <lastmod>2026-11-04</lastmod>
   </url>
   <url>
     <loc>https://kiroloskhairy.com/pages/certifications.html</loc>
-    <lastmod>2026-05-13</lastmod>
+    <lastmod>2026-11-04</lastmod>
   </url>
   <url>
     <loc>https://kiroloskhairy.com/ru/pages/certifications.html</loc>
-    <lastmod>2026-05-13</lastmod>
+    <lastmod>2026-11-04</lastmod>
   </url>
   <url>
     <loc>https://kiroloskhairy.com/pages/contact.html</loc>
-    <lastmod>2026-05-13</lastmod>
+    <lastmod>2026-11-04</lastmod>
   </url>
   <url>
     <loc>https://kiroloskhairy.com/ru/pages/contact.html</loc>
-    <lastmod>2026-05-13</lastmod>
+    <lastmod>2026-11-04</lastmod>
   </url>
+  <url><loc>https://kiroloskhairy.com/pages/projects/trace.html</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://kiroloskhairy.com/pages/projects/burp-aes.html</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://kiroloskhairy.com/pages/projects/cowrie.html</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://kiroloskhairy.com/ru/pages/projects/trace.html</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://kiroloskhairy.com/ru/pages/projects/burp-aes.html</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://kiroloskhairy.com/ru/pages/projects/cowrie.html</loc><lastmod>2026-11-04</lastmod></url>
 </urlset>

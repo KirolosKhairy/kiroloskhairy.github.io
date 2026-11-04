@@ -5,6 +5,20 @@
     templateId: "template_bqore2a"
   };
 
+  let servicePromise;
+  function loadService() {
+    if (window.emailjs) return Promise.resolve(window.emailjs);
+    if (!servicePromise) servicePromise = new Promise((resolve) => {
+      const script = document.createElement('script');
+      const timeout = setTimeout(() => { servicePromise = null; script.remove(); resolve(null); }, 8000);
+      script.src = 'https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js';
+      script.onload = () => { clearTimeout(timeout); resolve(window.emailjs || null); };
+      script.onerror = () => { clearTimeout(timeout); servicePromise = null; script.remove(); resolve(null); };
+      document.head.append(script);
+    });
+    return servicePromise;
+  }
+
   function getFormData(form) {
     const data = new FormData(form);
     return {
@@ -36,6 +50,11 @@
     const status = document.getElementById("form-status");
 
     if (!form) return;
+    form.addEventListener('focusin', () => { loadService(); }, {once:true});
+    const fallback = document.createElement('a');
+    fallback.className = 'mail-fallback'; fallback.hidden = true;
+    fallback.textContent = document.documentElement.lang === 'ru' ? 'Открыть почтовое приложение' : 'Open your mail app';
+    form.append(fallback);
 
     const messages = {
       required: form.dataset.requiredMessage || "Please fill in every required field.",
@@ -52,7 +71,9 @@
 
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
+      if (submit?.disabled || !form.reportValidity()) return;
       const data = getFormData(form);
+      fallback.hidden = true;
 
       if (!data.name || !data.email || !data.subject || !data.message) {
         setStatus(status, messages.required);
@@ -74,6 +95,7 @@
       });
 
       try {
+        await loadService();
         if (window.emailjs && typeof window.emailjs.send === "function") {
           window.emailjs.init({ publicKey: emailConfig.publicKey });
           await window.emailjs.send(emailConfig.serviceId, emailConfig.templateId, {
@@ -88,17 +110,14 @@
           return;
         }
 
-        setStatus(status, messages.emailUnavailable);
-        window.location.href = buildMailto(data, {
-          name: messages.mailNameLabel,
-          email: messages.mailEmailLabel
-        });
+        throw new Error('Email service unavailable');
       } catch {
-        setStatus(status, messages.fallback);
-        window.location.href = buildMailto(data, {
+        setStatus(status, document.documentElement.lang === 'ru' ? 'Не удалось отправить. Текст сохранён: повторите попытку или откройте почтовое приложение.' : 'Could not send. Your message is preserved: try again or open your mail app.');
+        fallback.href = buildMailto(data, {
           name: messages.mailNameLabel,
           email: messages.mailEmailLabel
         });
+        fallback.hidden = false;
       } finally {
         if (submit) {
           submit.disabled = false;

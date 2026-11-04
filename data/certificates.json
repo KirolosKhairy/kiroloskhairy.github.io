@@ -1,0 +1,418 @@
+{
+  "open-doors-winner-2026": {
+    "title": "Open Doors 2026 Winner",
+    "summary": "Winner — Computer Science and Data Science",
+    "issuer": "Open Doors / Association of Global Universities",
+    "date": "2026",
+    "description": "Winner diploma of the Open Doors International Olympiad in Computer Science and Data Science.",
+    "image": "/images/Certifications/certificates/open-doors-winner-2026.jpg",
+    "thumb": "/images/Certifications/thumbs/open-doors-winner-2026.jpg",
+    "ru": {
+      "title": "Победитель Open Doors 2026",
+      "summary": "Победитель — Computer Science and Data Science",
+      "issuer": "Open Doors / Ассоциация глобальных университетов",
+      "date": "2026",
+      "description": "Диплом победителя международной олимпиады Open Doors по профилю Computer Science and Data Science."
+    }
+  },
+  "ibm-cybersecurity-fundamentals-2025": {
+    "title": "IBM SkillsBuild — Cybersecurity Fundamentals",
+    "summary": "Cybersecurity fundamentals",
+    "issuer": "IBM SkillsBuild",
+    "date": "2025",
+    "description": "Certificate of completion for IBM SkillsBuild Cybersecurity Fundamentals.",
+    "image": "/images/Certifications/certificates/ibm-cybersecurity-fundamentals-2025.png",
+    "thumb": "/images/Certifications/thumbs/ibm-cybersecurity-fundamentals-2025.jpg",
+    "ru": {
+      "title": "IBM SkillsBuild — Основы кибербезопасности",
+      "summary": "Основы кибербезопасности",
+      "issuer": "IBM SkillsBuild",
+      "date": "2025",
+      "description": "Сертификат о прохождении курса IBM SkillsBuild по основам кибербезопасности."
+    }
+  },
+  "cisco-introduction-to-cybersecurity-2025": {
+    "title": "Cisco Networking Academy — Introduction to Cybersecurity",
+    "summary": "Introduction to Cybersecurity",
+    "issuer": "Cisco Networking Academy",
+    "date": "2025",
+    "description": "Certificate of course completion for Introduction to Cybersecurity.",
+    "image": "/images/Certifications/certificates/cisco-introduction-to-cybersecurity-2025.png",
+    "thumb": "/images/Certifications/thumbs/cisco-introduction-to-cybersecurity-2025.jpg",
+    "ru": {
+      "title": "Cisco Networking Academy — Введение в кибербезопасность",
+      "summary": "Введение в кибербезопасность",
+      "issuer": "Cisco Networking Academy",
+      "date": "2025",
+      "description": "Сертификат о прохождении курса «Введение в кибербезопасность»."
+    }
+  },
+  "fortinet-getting-started-cybersecurity-2025": {
+    "title": "Fortinet — Getting Started in Cybersecurity 3.0",
+    "summary": "Cybersecurity fundamentals course",
+    "issuer": "Fortinet Training Institute",
+    "date": "2025",
+    "description": "Certificate of completion for Getting Started in Cybersecurity 3.0.",
+    "image": "/images/Certifications/certificates/fortinet-getting-started-cybersecurity-2025.png",
+    "thumb": "/images/Certifications/thumbs/fortinet-getting-started-cybersecurity-2025.jpg",
+    "ru": {
+      "title": "Fortinet — Начало работы в кибербезопасности 3.0",
+      "summary": "Курс по основам кибербезопасности",
+      "issuer": "Fortinet Training Institute",
+      "date": "2025",
+      "description": "Сертификат о прохождении курса Getting Started in Cybersecurity 3.0."
+    }
+  },
+  "fortinet-threat-landscape-2025": {
+    "title": "Fortinet — Introduction to the Threat Landscape 3.0",
+    "summary": "Threat landscape course",
+    "issuer": "Fortinet Training Institute",
+    "date": "2025",
+    "description": "Certificate of completion for Introduction to the Threat Landscape 3.0.",
+    "image": "/images/Certifications/certificates/fortinet-threat-landscape-2025.png",
+    "thumb": "/images/Certifications/thumbs/fortinet-threat-landscape-2025.jpg",
+    "ru": {
+      "title": "Fortinet — Introduction to the Threat Landscape 3.0",
+      "summary": "Курс по ландшафту угроз",
+      "issuer": "Fortinet Training Institute",
+      "date": "2025",
+      "description": "Сертификат о прохождении курса Introduction to the Threat Landscape 3.0."
+    }
+  },
+  "netriders-ecir-prep-2025": {
+    "title": "NetRiders — eCIR Prep",
+    "summary": "eCIR preparation course",
+    "issuer": "NetRiders",
+    "date": "2025",
+    "description": "Certificate of completion for the eCIR preparation course.",
+    "image": "/images/Certifications/certificates/netriders-ecir-prep-2025.png",
+    "thumb": "/images/Certifications/thumbs/netriders-ecir-prep-2025.jpg",
+    "ru": {
+      "title": "NetRiders — eCIR Prep",
+      "summary": "Подготовительный курс eCIR",
+      "issuer": "NetRiders",
+      "date": "2025",
+      "description": "Сертификат о прохождении подготовительного курса eCIR."
+    }
+  },
+  "netriders-sec450-gsoc-prep-2025": {
+    "title": "NetRiders — SEC450 GSOC Prep",
+    "summary": "GSOC preparation course",
+    "issuer": "NetRiders",
+    "date": "2025",
+    "description": "Certificate of completion for SEC450 GSOC preparation.",
+    "image": "/images/Certifications/certificates/netriders-sec450-gsoc-prep-2025.png",
+    "thumb": "/images/Certifications/thumbs/netriders-sec450-gsoc-prep-2025.jpg",
+    "ru": {
+      "title": "NetRiders — SEC450 GSOC Prep",
+      "summary": "Подготовка к GSOC",
+      "issuer": "NetRiders",
+      "date": "2025",
+      "description": "Сертификат о прохождении подготовки SEC450 GSOC."
+    }
+  },
+  "netriders-sec504-gcih-prep-2025": {
+    "title": "NetRiders — SEC504 GCIH Prep",
+    "summary": "GCIH preparation course",
+    "issuer": "NetRiders",
+    "date": "2025",
+    "description": "Certificate of completion for SEC504 GCIH preparation.",
+    "image": "/images/Certifications/certificates/netriders-sec504-gcih-prep-2025.png",
+    "thumb": "/images/Certifications/thumbs/netriders-sec504-gcih-prep-2025.jpg",
+    "ru": {
+      "title": "NetRiders — SEC504 GCIH Prep",
+      "summary": "Подготовка к GCIH",
+      "issuer": "NetRiders",
+      "date": "2025",
+      "description": "Сертификат о прохождении подготовки SEC504 GCIH."
+    }
+  },
+  "netriders-pre-cybersecurity-2025": {
+    "title": "NetRiders — Pre-CyberSecurity",
+    "summary": "Cybersecurity preparation course",
+    "issuer": "NetRiders",
+    "date": "2025",
+    "description": "Certificate of completion for the Pre-CyberSecurity preparation course.",
+    "image": "/images/Certifications/certificates/netriders-pre-cybersecurity-2025.png",
+    "thumb": "/images/Certifications/thumbs/netriders-pre-cybersecurity-2025.jpg",
+    "ru": {
+      "title": "NetRiders — Pre-CyberSecurity",
+      "summary": "Подготовительный курс по кибербезопасности",
+      "issuer": "NetRiders",
+      "date": "2025",
+      "description": "Сертификат о прохождении подготовительного курса Pre-CyberSecurity."
+    }
+  },
+  "altai-infosec-2025": {
+    "title": "Altai State University",
+    "summary": "Information security analysis methods and practices",
+    "issuer": "Altai State University",
+    "date": "2025",
+    "description": "Certificate confirming successful completion of the additional professional qualification program in information security analysis methods and practices.",
+    "image": "/images/Certifications/certificates/altai-infosec-2025.png",
+    "thumb": "/images/Certifications/thumbs/altai-infosec-2025.jpg",
+    "ru": {
+      "title": "Алтайский государственный университет",
+      "summary": "Методы и практики анализа информационной безопасности",
+      "issuer": "Алтайский государственный университет",
+      "date": "2025",
+      "description": "Сертификат об успешном освоении дополнительной профессиональной программы по методам и практикам анализа информационной безопасности."
+    }
+  },
+  "eltex-network-2024": {
+    "title": "ELTEX Academy",
+    "summary": "Network Technologies Basics — Part 1",
+    "issuer": "ELTEX Academy",
+    "date": "24 Dec 2024",
+    "description": "Certificate confirming successful completion of the Network Technologies Basics — Part 1 course.",
+    "image": "/images/Certifications/certificates/eltex-network-2024.png",
+    "thumb": "/images/Certifications/thumbs/eltex-network-2024.jpg",
+    "ru": {
+      "title": "Академия ELTEX",
+      "summary": "Основы сетевых технологий — часть 1",
+      "issuer": "Академия ELTEX",
+      "date": "24 дек. 2024",
+      "description": "Сертификат об успешном прохождении курса «Основы сетевых технологий. Часть 1»."
+    }
+  },
+  "jatoba-db-2024": {
+    "title": "Jatoba DB Administration",
+    "summary": "Course — 40 academic hours",
+    "issuer": "Jatoba / Gazinformservice",
+    "date": "27 Dec 2024",
+    "description": "Certificate confirming completion of the Jatoba database administration course in the amount of 40 academic hours.",
+    "image": "/images/Certifications/certificates/jatoba-db-2024.png",
+    "thumb": "/images/Certifications/thumbs/jatoba-db-2024.jpg",
+    "ru": {
+      "title": "Администрирование СУБД Jatoba",
+      "summary": "Курс — 40 академических часов",
+      "issuer": "Jatoba / Газинформсервис",
+      "date": "27 дек. 2024",
+      "description": "Сертификат о прохождении курса по администрированию СУБД Jatoba в объёме 40 академических часов."
+    }
+  },
+  "urfu-web-2025": {
+    "title": "UrFU Web Development",
+    "summary": "Professional retraining — 288 hours",
+    "issuer": "Ural Federal University",
+    "date": "29 May 2025",
+    "description": "Professional retraining certificate for the program Fundamentals of Web Development, 288 hours.",
+    "image": "/images/Certifications/certificates/urfu-web-2025.png",
+    "thumb": "/images/Certifications/thumbs/urfu-web-2025.jpg",
+    "ru": {
+      "title": "УрФУ — Веб-разработка",
+      "summary": "Профессиональная переподготовка — 288 часов",
+      "issuer": "Уральский федеральный университет",
+      "date": "29 мая 2025",
+      "description": "Сертификат о профессиональной переподготовке по программе «Основы веб-разработки» в объёме 288 часов."
+    }
+  },
+  "stepik-algorithms-methods-2025": {
+    "title": "Stepik — Algorithms: Theory and Practice. Methods",
+    "summary": "Course certificate",
+    "issuer": "Stepik",
+    "date": "2025",
+    "description": "Certificate of completion for the Stepik course Algorithms: Theory and Practice. Methods.",
+    "image": "/images/Certifications/certificates/stepik-algorithms-methods-2025.png",
+    "thumb": "/images/Certifications/thumbs/stepik-algorithms-methods-2025.jpg",
+    "ru": {
+      "title": "Stepik — Алгоритмы: теория и практика. Методы",
+      "summary": "Сертификат о прохождении курса",
+      "issuer": "Stepik",
+      "date": "2025",
+      "description": "Сертификат о прохождении курса Stepik «Алгоритмы: теория и практика. Методы»."
+    }
+  },
+  "stepik-python-examples-2023": {
+    "title": "Stepik — Python in Examples and Problems",
+    "summary": "Course certificate",
+    "issuer": "Stepik",
+    "date": "2023",
+    "description": "Certificate of completion for the Stepik course Python in Examples and Problems.",
+    "image": "/images/Certifications/certificates/stepik-python-examples-2023.png",
+    "thumb": "/images/Certifications/thumbs/stepik-python-examples-2023.jpg",
+    "ru": {
+      "title": "Stepik — Python в примерах и задачах",
+      "summary": "Сертификат о прохождении курса",
+      "issuer": "Stepik",
+      "date": "2023",
+      "description": "Сертификат о прохождении курса Stepik «Python в примерах и задачах»."
+    }
+  },
+  "ix-ctf-cup-2025": {
+    "title": "IX CTF Cup of Russia",
+    "summary": "Qualification stage participant",
+    "issuer": "IX CTF Cup of Russia",
+    "date": "2–3 Nov 2025",
+    "description": "Certificate for participation in the qualification stage of the IX CTF Cup of Russia.",
+    "image": "/images/Certifications/certificates/ix-ctf-cup-2025.png",
+    "thumb": "/images/Certifications/thumbs/ix-ctf-cup-2025.jpg",
+    "ru": {
+      "title": "IX Кубок CTF России",
+      "summary": "Участник отборочного этапа",
+      "issuer": "IX Кубок CTF России",
+      "date": "2–3 нояб. 2025",
+      "description": "Сертификат участника отборочного этапа IX Кубка CTF России."
+    }
+  },
+  "cyberbitva-2025": {
+    "title": "Cyberbitva 2025",
+    "summary": "Cybersecurity competition participant",
+    "issuer": "Altai IT Forum / Transformation Forum 2025",
+    "date": "2025",
+    "description": "Certificate confirming participation in the Cyberbitva cybersecurity competition.",
+    "image": "/images/Certifications/certificates/cyberbitva-2025.png",
+    "thumb": "/images/Certifications/thumbs/cyberbitva-2025.jpg",
+    "ru": {
+      "title": "Кибербитва 2025",
+      "summary": "Участник соревнования по кибербезопасности",
+      "issuer": "Алтайский IT Форум / Форум «Трансформация» 2025",
+      "date": "2025",
+      "description": "Сертификат, подтверждающий участие в соревновании по кибербезопасности «Кибербитва»."
+    }
+  },
+  "ural-cup-ctf-2025": {
+    "title": "Ural Cup Cybersecurity 2025",
+    "summary": "Qualification stage — Team M2K",
+    "issuer": "Ural Cup",
+    "date": "21 Sep 2025",
+    "description": "Certificate confirming Team M2K participation in the qualification stage of the Ural Cup in cybersecurity.",
+    "image": "/images/Certifications/certificates/ural-cup-ctf-2025.png",
+    "thumb": "/images/Certifications/thumbs/ural-cup-ctf-2025.jpg",
+    "ru": {
+      "title": "Кубок Урала по кибербезопасности 2025",
+      "summary": "Отборочный этап — команда M2K",
+      "issuer": "Ural Cup",
+      "date": "21 сент. 2025",
+      "description": "Сертификат участия команды M2K в отборочном этапе Кубка Урала по кибербезопасности."
+    }
+  },
+  "regional-cup-ctf-2025": {
+    "title": "Regional Cup CTF 2025",
+    "summary": "Jeopardy CTF — Team M2K",
+    "issuer": "Regional Cup",
+    "date": "20–21 Dec 2025",
+    "description": "Certificate confirming participation in the Regional Cup online competition in the information security CTF discipline.",
+    "image": "/images/Certifications/certificates/regional-cup-ctf-2025.png",
+    "thumb": "/images/Certifications/thumbs/regional-cup-ctf-2025.jpg",
+    "ru": {
+      "title": "Кубок регионов CTF 2025",
+      "summary": "Jeopardy CTF — команда M2K",
+      "issuer": "Кубок регионов",
+      "date": "20–21 дек. 2025",
+      "description": "Сертификат участия в онлайн-соревновании «Кубок регионов» в дисциплине CTF."
+    }
+  },
+  "best-hack-2025": {
+    "title": "BEST HACK 2025",
+    "summary": "Participant — Data Science Final",
+    "issuer": "BEST HACK / Skoltech",
+    "date": "2025",
+    "description": "Certificate of participation in the Data Science Final of BEST HACK 2025.",
+    "image": "/images/Certifications/certificates/best-hack-2025.png",
+    "thumb": "/images/Certifications/thumbs/best-hack-2025.jpg",
+    "ru": {
+      "title": "BEST HACK 2025",
+      "summary": "Участник — финал Data Science",
+      "issuer": "BEST HACK / Skoltech",
+      "date": "2025",
+      "description": "Сертификат участника финала направления Data Science конкурса BEST HACK 2025."
+    }
+  },
+  "alfa-budushchee-hackathon-2025": {
+    "title": "Альфа-Будущее Hackathon 2025",
+    "summary": "Hackathon participant — selection round",
+    "issuer": "Альфа-Будущее",
+    "date": "2025",
+    "description": "Certificate confirming participation in the selection round of the Альфа-Будущее Hackathon 2025.",
+    "image": "/images/Certifications/certificates/alfa-budushchee-hackathon-2025.png",
+    "thumb": "/images/Certifications/thumbs/alfa-budushchee-hackathon-2025.jpg",
+    "ru": {
+      "title": "Хакатон «Альфа-Будущее» 2025",
+      "summary": "Участник хакатона — отборочный этап",
+      "issuer": "Альфа-Будущее",
+      "date": "2025",
+      "description": "Сертификат участника отборочного этапа хакатона «Альфа-Будущее» 2025."
+    }
+  },
+  "changellenge-cup-high-quality-15-2025": {
+    "title": "Changellenge Cup Moscow 2025",
+    "summary": "High Quality Awards — Top 15%",
+    "issuer": "Changellenge",
+    "date": "2025",
+    "description": "Certificate recognizing a Top 15% result in the Changellenge Cup Moscow 2025.",
+    "image": "/images/Certifications/certificates/changellenge-cup-high-quality-15-2025.png",
+    "thumb": "/images/Certifications/thumbs/changellenge-cup-high-quality-15-2025.jpg",
+    "ru": {
+      "title": "Changellenge Cup Moscow 2025",
+      "summary": "High Quality Awards — Top 15%",
+      "issuer": "Changellenge",
+      "date": "2025",
+      "description": "Сертификат, подтверждающий результат в Top 15% в Changellenge Cup Moscow 2025."
+    }
+  },
+  "icpc-ural-2025": {
+    "title": "ICPC Ural 2025",
+    "summary": "Honorable Mention — Ural Qualification",
+    "issuer": "ICPC Ural Regional Qualification",
+    "date": "18 Oct 2025",
+    "description": "Certificate of Achievement with Honorable Mention in the 2025 ICPC Ural Qualification.",
+    "image": "/images/Certifications/certificates/icpc-ural-2025.png",
+    "thumb": "/images/Certifications/thumbs/icpc-ural-2025.jpg",
+    "ru": {
+      "title": "ICPC Ural 2025",
+      "summary": "Honorable Mention — отборочный этап Урала",
+      "issuer": "ICPC Ural Regional Qualification",
+      "date": "18 окт. 2025",
+      "description": "Сертификат достижения с отметкой Honorable Mention в отборочном этапе ICPC Ural 2025."
+    }
+  },
+  "rucode-final-2025": {
+    "title": "RuCode Final",
+    "summary": "Participant — Division E–F",
+    "issuer": "RuCode",
+    "date": "19 Oct 2025",
+    "description": "Certificate of participation in the final of the international RuCode algorithmic programming championship, Division E–F.",
+    "image": "/images/Certifications/certificates/rucode-final-2025.png",
+    "thumb": "/images/Certifications/thumbs/rucode-final-2025.jpg",
+    "ru": {
+      "title": "Финал RuCode",
+      "summary": "Участник — дивизион E–F",
+      "issuer": "RuCode",
+      "date": "19 окт. 2025",
+      "description": "Сертификат участника финала международного чемпионата по алгоритмическому программированию RuCode, дивизион E–F."
+    }
+  },
+  "future-trajectory-olympiad-2026": {
+    "title": "Future Trajectory Olympiad 2026",
+    "summary": "Olympiad participant",
+    "issuer": "Future Trajectory",
+    "date": "2026",
+    "description": "Certificate associated with participation in the Future Trajectory Olympiad 2026.",
+    "image": "/images/Certifications/certificates/future-trajectory-olympiad-2026.png",
+    "thumb": "/images/Certifications/thumbs/future-trajectory-olympiad-2026.jpg",
+    "ru": {
+      "title": "Олимпиада «Будущая траектория» 2026",
+      "summary": "Участник олимпиады",
+      "issuer": "Будущая траектория",
+      "date": "2026",
+      "description": "Сертификат, связанный с участием в олимпиаде «Будущая траектория» 2026."
+    }
+  },
+  "studrussia-2025": {
+    "title": "StudRussia 2025",
+    "summary": "Participant certificate",
+    "issuer": "StudRussia",
+    "date": "2025",
+    "description": "Certificate of participation issued by StudRussia.",
+    "image": "/images/Certifications/certificates/studrussia-2025.png",
+    "thumb": "/images/Certifications/thumbs/studrussia-2025.jpg",
+    "ru": {
+      "title": "StudRussia 2025",
+      "summary": "Сертификат участника",
+      "issuer": "StudRussia",
+      "date": "2025",
+      "description": "Сертификат участника, выданный StudRussia."
+    }
+  }
+}
