@@ -43,7 +43,7 @@
   <link rel="stylesheet" href="/css/site.css?v=20261104-visual2">
 <script defer src="/Scripts/scripts.js?v=20261104-v2"></script>
   <script defer src="/Scripts/project-dialogs.js?v=20261104-v2"></script>
-  <link rel="stylesheet" href="/css/interactive.css?v=20261104-breakout">
+  <link rel="stylesheet" href="/css/interactive.css?v=20261104-workflow2">
   <script defer src="/Scripts/breakout-loader.js?v=20261104-2"></script>
 </head>
 
@@ -347,7 +347,44 @@
       </div>
     </section>
 
-<section class="section" id="incident-workflow"><div class="container"><div class="section-header"><p class="eyebrow">Практический подход</p><h2>От событий к выводам</h2></div><div class="incident-flow"><details class="incident-step" name="incident-workflow" open><summary><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/logs.svg')"></span><span>События и журналы</span></summary><p>Поиск и просмотр событий безопасности с Wazuh и ELK Stack.</p><a href="/ru/#skills">Связанная практика</a></details><details class="incident-step" name="incident-workflow"><summary><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/activity.svg')"></span><span>Первичный анализ</span></summary><p>Разбор подозрительных индикаторов и классификация находок.</p><a href="/ru/#experience">Связанная практика</a></details><details class="incident-step" name="incident-workflow"><summary><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/file-search.svg')"></span><span>Исследование</span></summary><p>Сбор артефактов Windows и проверка их целостности.</p><a href="/ru/pages/projects/trace.html">Связанная практика</a></details><details class="incident-step" name="incident-workflow"><summary><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/workflow.svg')"></span><span>Документирование</span></summary><p>Фиксация результатов и подготовка отчётов HTML/PDF.</p><a href="/ru/pages/projects/trace.html">Связанная практика</a></details></div></div></section>
+    <section class="section" id="incident-workflow">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Практический подход</p>
+          <h2>От событий к выводам</h2>
+        </div>
+        <ol class="incident-flow" role="list">
+          <li class="incident-step">
+            <div class="incident-step-top"><span class="incident-symbol ui-icon" aria-hidden="true" style="--icon:url('/images/icons/logs.svg')"></span><span class="incident-number" aria-hidden="true">01</span></div>
+            <h3>События и журналы</h3>
+            <p>Поиск и просмотр событий безопасности с Wazuh и ELK Stack.</p>
+            <ul class="incident-evidence" aria-label="Инструменты и фокус" role="list"><li>Wazuh</li><li>ELK Stack</li></ul>
+            <a href="/ru/#skills"><span>Навыки мониторинга</span><span class="ui-icon incident-link-arrow" aria-hidden="true" style="--icon:url('/images/icons/arrow-up.svg')"></span></a>
+          </li>
+          <li class="incident-step">
+            <div class="incident-step-top"><span class="incident-symbol ui-icon" aria-hidden="true" style="--icon:url('/images/icons/activity.svg')"></span><span class="incident-number" aria-hidden="true">02</span></div>
+            <h3>Первичный анализ</h3>
+            <p>Разбор подозрительных индикаторов и классификация находок.</p>
+            <ul class="incident-evidence" aria-label="Инструменты и фокус" role="list"><li>Индикаторы</li><li>Triage</li></ul>
+            <a href="/ru/#experience"><span>Практика анализа</span><span class="ui-icon incident-link-arrow" aria-hidden="true" style="--icon:url('/images/icons/arrow-up.svg')"></span></a>
+          </li>
+          <li class="incident-step">
+            <div class="incident-step-top"><span class="incident-symbol ui-icon" aria-hidden="true" style="--icon:url('/images/icons/file-search.svg')"></span><span class="incident-number" aria-hidden="true">03</span></div>
+            <h3>Исследование</h3>
+            <p>Сбор артефактов Windows и проверка их целостности.</p>
+            <ul class="incident-evidence" aria-label="Инструменты и фокус" role="list"><li>Windows</li><li>TRACE</li></ul>
+            <a href="/ru/pages/projects/trace.html"><span>Проект TRACE</span><span class="ui-icon incident-link-arrow" aria-hidden="true" style="--icon:url('/images/icons/arrow-up.svg')"></span></a>
+          </li>
+          <li class="incident-step">
+            <div class="incident-step-top"><span class="incident-symbol ui-icon" aria-hidden="true" style="--icon:url('/images/icons/workflow.svg')"></span><span class="incident-number" aria-hidden="true">04</span></div>
+            <h3>Документирование</h3>
+            <p>Фиксация результатов и подготовка отчётов HTML/PDF.</p>
+            <ul class="incident-evidence" aria-label="Инструменты и фокус" role="list"><li>HTML</li><li>PDF</li></ul>
+            <a href="/ru/pages/projects/trace.html"><span>Отчёты в TRACE</span><span class="ui-icon incident-link-arrow" aria-hidden="true" style="--icon:url('/images/icons/arrow-up.svg')"></span></a>
+          </li>
+        </ol>
+      </div>
+    </section>
     <section class="section alt" id="education">
       <div class="container">
         <div class="section-header">

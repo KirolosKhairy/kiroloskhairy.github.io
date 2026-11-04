@@ -43,7 +43,7 @@
   <link rel="stylesheet" href="/css/site.css?v=20261104-visual2">
 <script defer src="/Scripts/scripts.js?v=20261104-v2"></script>
   <script defer src="/Scripts/project-dialogs.js?v=20261104-v2"></script>
-  <link rel="stylesheet" href="/css/interactive.css?v=20261104-breakout">
+  <link rel="stylesheet" href="/css/interactive.css?v=20261104-workflow2">
   <script defer src="/Scripts/breakout-loader.js?v=20261104-2"></script>
 </head>
 
@@ -351,7 +351,44 @@
       </div>
     </section>
 
-<section class="section" id="incident-workflow"><div class="container"><div class="section-header"><p class="eyebrow">Practical workflow</p><h2>From events to findings</h2></div><div class="incident-flow"><details class="incident-step" name="incident-workflow" open><summary><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/logs.svg')"></span><span>Events & logs</span></summary><p>Search and review security events with Wazuh and ELK Stack.</p><a href="/#skills">Related work</a></details><details class="incident-step" name="incident-workflow"><summary><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/activity.svg')"></span><span>Initial analysis</span></summary><p>Review suspicious indicators and classify findings.</p><a href="/#experience">Related work</a></details><details class="incident-step" name="incident-workflow"><summary><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/file-search.svg')"></span><span>Investigation</span></summary><p>Collect Windows artifacts and verify their integrity.</p><a href="/pages/projects/trace.html">Related work</a></details><details class="incident-step" name="incident-workflow"><summary><span class="ui-icon" aria-hidden="true" style="--icon:url('/images/icons/workflow.svg')"></span><span>Reporting</span></summary><p>Document findings and prepare HTML/PDF reports.</p><a href="/pages/projects/trace.html">Related work</a></details></div></div></section>
+    <section class="section" id="incident-workflow">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Practical workflow</p>
+          <h2>From events to findings</h2>
+        </div>
+        <ol class="incident-flow" role="list">
+          <li class="incident-step">
+            <div class="incident-step-top"><span class="incident-symbol ui-icon" aria-hidden="true" style="--icon:url('/images/icons/logs.svg')"></span><span class="incident-number" aria-hidden="true">01</span></div>
+            <h3>Events & logs</h3>
+            <p>Search and review security events with Wazuh and ELK Stack.</p>
+            <ul class="incident-evidence" aria-label="Tools and focus" role="list"><li>Wazuh</li><li>ELK Stack</li></ul>
+            <a href="/#skills"><span>Monitoring skills</span><span class="ui-icon incident-link-arrow" aria-hidden="true" style="--icon:url('/images/icons/arrow-up.svg')"></span></a>
+          </li>
+          <li class="incident-step">
+            <div class="incident-step-top"><span class="incident-symbol ui-icon" aria-hidden="true" style="--icon:url('/images/icons/activity.svg')"></span><span class="incident-number" aria-hidden="true">02</span></div>
+            <h3>Initial analysis</h3>
+            <p>Review suspicious indicators and classify findings.</p>
+            <ul class="incident-evidence" aria-label="Tools and focus" role="list"><li>Indicators</li><li>Triage</li></ul>
+            <a href="/#experience"><span>Practical training</span><span class="ui-icon incident-link-arrow" aria-hidden="true" style="--icon:url('/images/icons/arrow-up.svg')"></span></a>
+          </li>
+          <li class="incident-step">
+            <div class="incident-step-top"><span class="incident-symbol ui-icon" aria-hidden="true" style="--icon:url('/images/icons/file-search.svg')"></span><span class="incident-number" aria-hidden="true">03</span></div>
+            <h3>Investigation</h3>
+            <p>Collect Windows artifacts and verify their integrity.</p>
+            <ul class="incident-evidence" aria-label="Tools and focus" role="list"><li>Windows</li><li>TRACE</li></ul>
+            <a href="/pages/projects/trace.html"><span>TRACE case study</span><span class="ui-icon incident-link-arrow" aria-hidden="true" style="--icon:url('/images/icons/arrow-up.svg')"></span></a>
+          </li>
+          <li class="incident-step">
+            <div class="incident-step-top"><span class="incident-symbol ui-icon" aria-hidden="true" style="--icon:url('/images/icons/workflow.svg')"></span><span class="incident-number" aria-hidden="true">04</span></div>
+            <h3>Reporting</h3>
+            <p>Document findings and prepare HTML/PDF reports.</p>
+            <ul class="incident-evidence" aria-label="Tools and focus" role="list"><li>HTML</li><li>PDF</li></ul>
+            <a href="/pages/projects/trace.html"><span>Reporting in TRACE</span><span class="ui-icon incident-link-arrow" aria-hidden="true" style="--icon:url('/images/icons/arrow-up.svg')"></span></a>
+          </li>
+        </ol>
+      </div>
+    </section>
     <section class="section alt" id="education">
       <div class="container">
         <div class="section-header">
